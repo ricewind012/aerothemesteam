@@ -76,7 +76,7 @@
 }
 
 #DriveUsageDot {
-	--size: var(--text--font-size-md);
+	--size: var(--text--size-md);
 
 	@include style.white-gradient;
 

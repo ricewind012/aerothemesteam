@@ -88,7 +88,7 @@
 	background: none;
 	border: none;
 	box-shadow: none;
-	font-size: var(--text--font-size-md);
+	font-size: var(--text--size-md);
 	margin-block-start: 0;
 }
 
@@ -192,7 +192,7 @@
 
 #ScreenshotCaption#HasCaption {
 	border-radius: 0 0 var(--rounding-lg) var(--rounding-lg);
-	font-size: var(--text--font-size-md);
+	font-size: var(--text--size-md);
 	margin-inline-end: 0;
 	margin-block-end: calc(1lh + var(--text-spacing));
 	max-width: unset;
@@ -231,6 +231,6 @@
 
 #ReviewText {
 	color: inherit;
-	font-size: var(--text--font-size-md);
+	font-size: var(--text--size-md);
 }
 /*#endregion*/

@@ -1,7 +1,7 @@
 @use "mixins/controls";
 
 [style$="--gap: var(--spacing-4); --icon-size: 54px;"] {
-	font-size: var(--text--font-size-md);
+	font-size: var(--text--size-md);
 	gap: 0;
 	padding: 0;
 
@@ -24,13 +24,13 @@
 		// Header
 		[style="--flex-grow: 1; --direction: column; --gap: var(--spacing-1);"] {
 			color: var(--blue-text);
-			font-size: var(--text--font-size-md);
+			font-size: var(--text--size-md);
 			font-weight: bold;
 			gap: var(--library--spacing-x05);
 			text-shadow: var(--library--header-text-shadow);
 
 			& > h1 {
-				font-size: var(--text--font-size-xl);
+				font-size: var(--text--size-xl);
 				font-weight: bold;
 			}
 		}
