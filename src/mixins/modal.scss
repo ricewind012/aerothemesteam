@@ -20,7 +20,11 @@
 @mixin header {
 	@include library.section-header;
 
-	background-image: linear-gradient(0deg, var(--blue-dark), var(--blue-light));
+	background-image: linear-gradient(
+		180deg,
+		var(--blue-light),
+		var(--blue-dark)
+	);
 	display: block;
 	font-size: var(--text--size-md);
 	line-height: 2;

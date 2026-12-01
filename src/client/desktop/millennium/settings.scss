@@ -28,6 +28,7 @@
 	&::after {
 		// Make the latter 50% transparent for dark themes
 		background: linear-gradient(
+			180deg,
 			var(--dialog--bg),
 			color-mix(in srgb, var(--dialog--fg) 50%, transparent)
 		);

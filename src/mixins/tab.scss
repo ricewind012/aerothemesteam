@@ -12,6 +12,7 @@
 	#{$selected} {
 		--inverse-border-color: var(--desktoptab--item-gradient-end);
 		background-image: linear-gradient(
+			180deg,
 			#fff 18.86%,
 			var(--desktoptab--item-gradient-end) 95.54%
 		);

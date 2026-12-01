@@ -95,6 +95,7 @@
 
 #OpenedItemHeaderControls {
 	background: linear-gradient(
+		180deg,
 		hsla(from var(--listitem--item-gradient-start) h s l / 1),
 		hsla(from var(--listitem--item-gradient-end) h s l / 1)
 	);

@@ -269,9 +269,9 @@
 
 	:where(& .DialogHeader) {
 		background-image: linear-gradient(
-			0deg,
-			hsl(from var(--blue-dark) 0 s l),
-			hsl(from var(--blue-light) 0 s l)
+			180deg,
+			hsl(from var(--blue-light) 0 s l),
+			hsl(from var(--blue-dark) 0 s l)
 		);
 		border-color: hsl(from var(--library--section-header-border-color) 0 s l);
 		color: hsl(from var(--blue-text) 0 s l);

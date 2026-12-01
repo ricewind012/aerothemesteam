@@ -34,7 +34,7 @@
 
 @mixin lighter($opacity) {
 	--lighter: rgba(255, 255, 255, var(--lighter-opacity));
-	--lighter-bg: linear-gradient(0deg, var(--lighter), var(--lighter));
+	--lighter-bg: linear-gradient(var(--lighter), var(--lighter));
 	--lighter-opacity: #{$opacity};
 }
 
