@@ -19,7 +19,7 @@
 	background:
 		var(--icon) var(--icon-pos) / var(--icon-size-w) var(--icon-size-h)
 			no-repeat,
-		linear-gradient(0deg, var(--white-border-color), var(--white-border-color))
+		linear-gradient(var(--white-border-color), var(--white-border-color))
 			var(--white-border-pos) / var(--white-border-size) no-repeat,
 		radial-gradient(60% 6px at 50% -1px, var(--gradient-color-1), transparent),
 		linear-gradient(
@@ -30,7 +30,7 @@
 			var(--gradient-color-4) 100%
 		);
 	border: 1px solid var(--button-border);
-	border-radius: var(--border-radius);
+	border-radius: var(--rounding-md);
 	box-shadow: inset 0 0 0 1px var(--button-shadow);
 
 	&:hover {

@@ -1,0 +1,20 @@
+@use "mixins/controls";
+
+#Unlocked {
+	--bg: var(--progressbar--fill-bg-mid);
+
+	@include controls.progress-bar-multicolor-part(
+		$excluded-sel: "&:not(:last-child)"
+	);
+
+	&#DLC {
+		--bg: oklch(
+			from var(--progressbar--fill-bg-mid) l c var(--progressbar--h-purple)
+		);
+	}
+
+	&#Dimmed,
+	&#NoneUnlocked {
+		--bg: oklch(from var(--progressbar--fill-bg-mid) l 0 h);
+	}
+}
