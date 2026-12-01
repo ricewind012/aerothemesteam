@@ -21,6 +21,7 @@
 
 #BottomSection {
 	padding: var(--library--spacing-x05);
+	padding-block-start: 0;
 }
 
 #Button {
@@ -128,8 +129,7 @@
 
 #TopSection {
 	margin: 0;
-	// 10 - 6
-	margin-block-end: 4px;
+	margin-block-end: var(--text-spacing);
 }
 
 #TopSectionInner {

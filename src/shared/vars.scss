@@ -34,10 +34,6 @@
 	--text-spacing: 4px;
 	--title-bar-height: 32px;
 
-	@media (prefers-reduced-motion: reduced) {
-		--anim-time: 0ms;
-	}
-
 	// Imitation of native Windows 7 controls
 	--dialog--bg: #f0f0f0;
 	--dialog--fg: var(--fg-main);
@@ -199,5 +195,9 @@
 		--title-bar-height: 0px;
 		--steamdesktop--top-bar-drag: no-drag;
 		--desktoptab--item-spacing-block: 3px;
+	}
+
+	@media (prefers-reduced-motion: reduced) {
+		--anim-time: 0ms;
 	}
 }

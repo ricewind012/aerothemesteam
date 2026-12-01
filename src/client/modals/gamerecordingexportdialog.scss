@@ -19,14 +19,14 @@
 		@include library.header-primary;
 
 		letter-spacing: 0;
-		margin-block-end: var(--library--spacing-x05);
+		margin-block-end: var(--text-spacing);
 		text-transform: none;
 	}
 
 	#Primary {
 		@include library.header-secondary;
 
-		margin-block-end: var(--library--spacing-x05);
+		margin-block-end: var(--text-spacing);
 	}
 }
 
