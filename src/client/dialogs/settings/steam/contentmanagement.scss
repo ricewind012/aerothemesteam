@@ -2,6 +2,17 @@
 @use "mixins/controls";
 @use "mixins/style";
 
+$-colors: (
+	DLC: purple,
+	Games: green,
+	Media: orange,
+	Other: blue,
+	OtherDot: blue,
+	Shader: magenta,
+	Updates: red,
+	Workshop: aqua,
+);
+
 #AppBody,
 #AppHeader,
 #AppName {
@@ -43,35 +54,13 @@
 	);
 }
 
-// Same colors, but from the same base as the progress bar background
 #DriveUsage {
-	&DLC {
-		--bg: hsl(286 70% 45%);
-	}
+	@each $k, $v in $-colors {
+		$name: var(--progressbar--h-#{$v});
 
-	&Games {
-		--bg: hsl(184 70% 45%);
-	}
-
-	&Media {
-		--bg: hsl(125 70% 45%);
-	}
-
-	&Other,
-	&OtherDot {
-		--bg: hsl(226 70% 45%);
-	}
-
-	&Shader {
-		--bg: hsl(327 70% 45%);
-	}
-
-	&Updates {
-		--bg: hsl(19 70% 45%);
-	}
-
-	&Workshop {
-		--bg: hsl(84 70% 45%);
+		&#{$k} {
+			--bg: oklch(from var(--progressbar--fill-bg-mid) l c #{$name});
+		}
 	}
 }
 

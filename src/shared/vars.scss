@@ -73,7 +73,17 @@
 	--desktoptab--item-spacing-block: 9px;
 	--desktoptab--item-spacing-inline: 12px;
 
-	--progressbar--fill-bg: oklch(0.7461 0.1907 130.2);
+	--progressbar--fill-bg-start: oklch(0.6087 0.138 129.1);
+	--progressbar--fill-bg-mid: oklch(0.7461 0.1907 130.2);
+	--progressbar--fill-bg-end: oklch(0.8739 0.104 125.4);
+
+	--progressbar--h-red: 19;
+	--progressbar--h-orange: 86;
+	--progressbar--h-green: 130.2;
+	--progressbar--h-aqua: 184;
+	--progressbar--h-blue: 226;
+	--progressbar--h-purple: 286;
+	--progressbar--h-magenta: 327;
 
 	--tag--spacing: 2.5px;
 

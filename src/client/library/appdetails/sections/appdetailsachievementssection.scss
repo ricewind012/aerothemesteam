@@ -34,13 +34,15 @@
 		background: linear-gradient(
 			135deg,
 			transparent var(--pct, 75%),
-			oklch(from var(--progressbar--fill-bg) l c var(--hue, h) / 0.25)
+			oklch(from var(--progressbar--fill-bg-mid) l c var(--hue, h) / 0.25)
 		);
-		color: oklch(from var(--progressbar--fill-bg) calc(l / 2) c var(--hue, h));
+		color: oklch(
+			from var(--progressbar--fill-bg-mid) calc(l / 2) c var(--hue, h)
+		);
 		padding: var(--library--spacing-x05) var(--library--spacing);
 
 		&#DLC {
-			--hue: 286;
+			--hue: var(--progressbar--h-purple);
 			--pct: 50%;
 		}
 	}
